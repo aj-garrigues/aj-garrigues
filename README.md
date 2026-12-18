@@ -42,7 +42,7 @@ Explore [Services](https://wevolic.com/services), [Portfolio](https://wevolic.co
 - **Facebook:** [facebook.com/Wevolic](https://www.facebook.com/Wevolic)
 - **Founder Portfolio:** [ajgarrigues.com](https://ajgarrigues.com)
 - **Founder LinkedIn:** [linkedin.com/in/aj-nocolai-garrigues](https://www.linkedin.com/in/aj-nocolai-garrigues/)
-- **Email:** [consult.wevolic@gmail.com](mailto:consult.wevolic@gmail.com)
+- **Email:** [hello@wevolic.com](mailto:hello@wevolic.com)
 - **Phone:** [+63 927 173 9215](tel:+639271739215)
 - **Office:** Blk 4 Lot 10 Carnation St, Royal Residences, Phase 2 Imperial, Calulut, San Fernando, Pampanga 2000, Philippines
 - **Hours:** 24/7 (PHT, UTC+8)
